@@ -1,49 +1,175 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Muneeb Chaudhry — Builder, Product Security Engineer & Founder</title><meta name="description" content="Curious since 15. Muneeb Chaudhry builds software, secures systems, and explores new products as the founder of ESNEXUS."><meta name="theme-color" content="#f4f6f8"><link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./professional.css?v=mc2"><script src="./professional.js" defer></script><style>
-.editorial{background:#f7f5ef}.cover{max-width:1260px;margin:auto;padding:clamp(32px,5vw,76px) clamp(20px,4vw,56px);display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}.cover h1{font:normal clamp(60px,7.4vw,112px)/.93 Georgia,serif;letter-spacing:-.07em;margin:20px 0 30px}.cover h1 i{color:#a13c24;font-weight:400}.cover p{max-width:34em;line-height:1.65}.cover .byline,.rack-caption{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}.cover-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:24px}.cover-links a,.case-strip a{text-decoration:underline;text-underline-offset:4px}.cover-links a:first-child{background:#222d30;color:white;padding:12px 20px;border-radius:3px;text-decoration:none}.security-cover{width:100%;aspect-ratio:6/5;object-fit:cover;border-radius:6px;display:block}.case-strip{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1160px;margin:0 auto 55px;border-block:1px solid #b7bdb9;padding:28px 20px}.case-strip h2{font:normal 29px/1.2 Georgia;margin:8px 0}.case-strip p{color:#445258}.case-strip small{font:600 12px ui-monospace,monospace;color:#96432e}@media(max-width:760px){.cover,.case-strip{grid-template-columns:1fr}.cover h1{font-size:clamp(58px,13vw,84px)}.case-strip{margin-inline:20px;padding-inline:0;gap:24px}.rack-bank{padding:16px 6% 24px}}@media(prefers-reduced-motion:reduce){.rack-unit:after{animation:none!important}}
-.cover .cover-monogram{display:block;width:clamp(130px,14vw,160px);height:auto;margin:0 0 25px}
-
-/* Keep the story illustration in the reading flow on single-column screens. */
-@media (max-width: 760px) {
-  .editorial .story-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .editorial .story-visual {
-    position: relative;
-    top: auto;
-    z-index: auto;
-    width: min(200px, 68vw);
-    margin: 28px auto 8px;
-    box-shadow: none;
-  }
-  .editorial .story-chapters { margin-top: 0; }
-  .editorial .story-chapter { min-height: auto; padding: 32px 0; }
-  .editorial .story-chapter h3 { margin: 10px 0 12px; max-width: 100%; }
-  .editorial .story-chapter p { margin: 0; line-height: 1.65; }
-  .editorial .story-chapter p + p, .editorial .story-chapter a { margin-top: 14px; }
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muneeb Chaudhry | Product Security Engineer</title>
+<meta name="description" content="Muneeb Chaudhry’s security portfolio, including SecureRAG lab results, cloud infrastructure experience and application security projects.">
+<link rel="icon" href="./favicon.svg">
+<meta name="theme-color" content="#060c0f">
+<style>
+*{box-sizing:border-box}
+:root{--green:#51efd0;--orange:#ffa36b;--line:#203235;--muted:#adc0c4;color-scheme:dark}
+body{margin:0;background:#060c0f;color:#f7fafb;font:16px/1.6 Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--green)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:5px}
+.wrap{width:min(88%,1240px);margin:auto}
+header,section{border-bottom:1px solid var(--line)}
+.bar,nav,.brand,.actions,footer .wrap,.end{display:flex;align-items:center;gap:24px}
+.bar,footer .wrap,.end{justify-content:space-between;padding-block:22px}
+.brand{font-size:21px;letter-spacing:1px;font-weight:800;gap:10px}
+.brand svg{width:35px}
+.brand span,.kicker,.arrow{color:var(--green)}
+nav{font-size:15px;color:#c9d5d6;gap:clamp(20px,3vw,46px)}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;gap:18px;border:1px solid #425154;border-radius:30px;background:#0c1418;color:white;padding:13px 23px;font:bold 14px/1.5 Arial;cursor:pointer}
+.btn:hover,button:hover{border-color:var(--green)}
+.primary{background:var(--orange);color:#151110;border-color:transparent}
+.primary:hover{background:#ffb88c;color:#111}
+.bar .btn{padding:10px 20px}
+button{display:none}
+.hero{background:radial-gradient(ellipse at 73% 45%,#06353199,transparent 48%),linear-gradient(130deg,#091416,transparent 55%);position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='138' viewBox='0 0 80 138'%3E%3Cpath d='M0 0v23l40 23 40-23V0M40 46v46L0 115v23m40-46 40 23v23' stroke='%2352e6cd' fill='none'/%3E%3C/svg%3E");opacity:.095;mask-image:linear-gradient(150deg,#000,transparent 65%,#000)}
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding-block:clamp(52px,5vw,86px)}
+.kicker{font:600 12px/1.6 monospace;letter-spacing:1.7px;text-transform:uppercase}
+.kicker:before{content:"";display:inline-block;width:7px;height:7px;background:var(--green);border-radius:100%;box-shadow:0 0 12px #1effc8;margin:0 12px 2px 0}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.06;letter-spacing:-.055em}
+h1{font-size:clamp(64px,7.4vw,106px);margin:26px 0}
+em{font-style:normal;color:var(--orange)}
+p{color:var(--muted);max-width:50ch}
+.hero p{font-size:clamp(17px,1.34vw,20px);max-width:46ch}
+.actions{margin-top:34px;gap:14px;flex-wrap:wrap}
+.band{padding-block:clamp(58px,6vw,94px)}
+h2{font-size:clamp(36px,3.8vw,56px);margin:18px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:42px}
+.card{display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(135deg,#0f1f21,#091115);border:1px solid #253939;padding:30px;border-radius:16px}
+.card:hover{border-color:var(--green)}
+.card>svg{width:36px;height:36px;stroke:var(--green);fill:none;stroke-width:1.5}
+h3{font-size:26px;margin:25px 0 14px}
+.card p{margin-bottom:30px}
+.arrow{margin-top:auto;font-weight:bold;font-size:14px}
+.research{background:#091315}
+.research .split{gap:7%}
+details{border-top:1px solid #324649;padding:21px 0}
+details:last-child{border-bottom:1px solid #324649}
+summary{cursor:pointer;list-style:none;font-size:20px;font-weight:bold}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--green)}
+details[open] summary:after{content:"−"}
+details p{margin-top:12px}
+footer{color:var(--muted);font-size:14px}
+footer .wrap{padding-block:32px;flex-wrap:wrap}
+@media(max-width:950px){
+.split{grid-template-columns:1.12fr 1fr}
+.bar{position:relative;gap:12px}
+nav{gap:15px;font-size:14px}
+.card{padding:21px}
+.actions .btn{padding:12px 16px;gap:8px}
 }
-.engineer-scene{margin:0;border-radius:6px;overflow:hidden;background:#eadfcf}.engineer-scene img{animation:review-pan 4s ease-out both}@keyframes review-pan{from{transform:scale(1.065)}to{transform:scale(1)}}@media(prefers-reduced-motion:reduce){.engineer-scene img{animation:none}}</style></head><body class="editorial"><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="./">Muneeb<span>Chaudhry</span></a><button class="menu-btn" id="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks">Menu</button><div class="nav-links" id="navlinks"><a href="#story">My story</a><a href="./projects/">Projects</a><a href="./expertise/">Expertise</a><a href="./experience/">Experience</a><a href="./expertise/certifications.html">Certifications</a><a class="contact-link" href="mailto:muneebchaudhry2000@gmail.com">Let’s talk</a></div></nav></header>
-<main id="main"><section class="cover"><div><img class="cover-monogram" src="data:image/webp;base64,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" alt="MC monogram" width="160" decoding="sync"><span class="byline">Product security engineer · Virginia</span><h1>Muneeb<br><i>Chaudhry.</i></h1><p>At 15, I wanted to understand how computers worked. In data centers, that question became more specific: when a service goes down, which part actually failed?</p><p>Today I build software and test what it trusts. I’m bringing that experience into ESNEXUS, starting with how engineers review cloud changes.</p><div class="cover-links"><a href="#story">Follow my story</a><a href="#work">See my work</a></div></div><figure class="engineer-scene"><img class="security-cover" src="./experience/images/code-magnifier.webp" alt="A magnifying glass reveals a terracotta beetle among lines of cobalt source code" fetchpriority="high"></figure></section><section class="case-strip" aria-label="Current work"><article><small>SECURERAG / LAB FINDING</small><h2>Same question. Different source.</h2><p>In one retrieval test, changing the source document changed the model’s answer. I documented the result alongside a test where the suspected behavior didn’t reproduce.</p><a href="./projects/securerag/evidence/">Read the test evidence</a></article><article><small>ESNEXUS TWIN / IN DEVELOPMENT</small><h2>Before the change goes live.</h2><p>I’m building toward a tool that helps platform engineers see which services a proposed cloud change could affect before they approve it.</p><a href="https://www.esnexus.com/products.html">Explore Twin</a></article></section><section class="origin-story" id="story" aria-labelledby="story-title">
-  <div class="wrap story-intro"><div class="eyebrow">The story behind the work</div><h2 id="story-title">One question led<br>to the next.</h2><p>Curiosity became a way of thinking. Building gave it a direction.</p><button class="motion-toggle" type="button" aria-pressed="false">Pause animation</button></div>
-  <div class="wrap story-layout">
-    <div class="story-visual" aria-hidden="true" data-scene="curiosity">
-      <div class="story-orbit orbit-one"></div><div class="story-orbit orbit-two"></div>
-      <div class="story-core"><span class="core-symbol">?</span><span class="core-label">CURIOSITY</span></div>
-      <div class="system-node node-a">Ideas</div><div class="system-node node-b">Code</div><div class="system-node node-c">Systems</div><div class="system-node node-d">Trust</div>
-      <div class="signal signal-a"></div><div class="signal signal-b"></div><div class="story-grid"></div>
-      <div class="scene-caption">It started with a question.</div>
-    </div>
-    <div class="story-chapters">
-      <article class="story-chapter" data-scene="curiosity" data-symbol="?" data-label="CURIOSITY" data-caption="It started with a question."><span class="chapter-time">Age 15 · The beginning</span><h3>How does this work?</h3><p>At 15, I was curious about technology and the systems behind it. I wanted to understand how things worked. That curiosity is still the starting point for what I do today.</p><p class="chapter-thought">Look closer. Ask another question.</p></article>
-      <article class="story-chapter" data-scene="building" data-symbol="{ }" data-label="BUILDING" data-caption="Questions become things you can build."><span class="chapter-time">Following the curiosity</span><h3>Could I build something useful?</h3><p>That interest grew into a drive to build. Software gave me a way to turn an idea into something tangible, work through the details, and learn from what happened.</p><p class="chapter-thought">An idea becomes real when you start making it.</p></article>
-      <article class="story-chapter" data-scene="systems" data-symbol="+" data-label="SYSTEMS" data-caption="Every system depends on another."><span class="chapter-time">Working with infrastructure</span><h3>What makes a system dependable?</h3><p>My experience in data center environments brought me closer to the infrastructure behind software. Dependencies, diagnostics, and operational constraints gave those early questions real-world context.</p><a href="./experience/">Explore my experience</a></article>
-      <article class="story-chapter" data-scene="security" data-symbol="◇" data-label="SECURITY" data-caption="Understand the boundaries. Strengthen the system."><span class="chapter-time">Product security</span><h3>How could this be compromised?</h3><p>Building a system also means understanding how someone could misuse it. I bring that perspective to applications and AI systems through threat modeling, testing, and better security controls.</p><a href="./projects/securerag/">See the SecureRAG case study</a></article>
-      <article class="story-chapter" data-scene="founder" data-symbol="E" data-label="ESNEXUS" data-caption="The next chapter is being built."><span class="chapter-time">Today · Building ESNEXUS</span><h3>What is worth building next?</h3><p>As a product security engineer and founder, I’m bringing those questions together. ESNEXUS is where I’m exploring useful products with security considered from the beginning.</p><p class="chapter-thought">The curiosity stayed. The ambition grew.</p><a href="./projects/">Explore my projects</a></article>
-    </div>
-  </div>
-</section><section class="work-section wrap" id="work"><div class="editorial-heading"><div><h2>Security <em>projects.</em></h2></div><a class="underlink" href="./projects/">View all projects</a></div><div class="work-links"><a href="./projects/#appsec"><span>Application security · Planned</span><h3>Tenant isolation in a document API</h3><p>Can two customers use the same API while keeping their documents private?</p></a>
-<a href="./projects/#network"><span>Network security · Planned</span><h3>Segmenting a three-tier service</h3><p>Which services actually need to reach the database?</p></a>
-<a href="./projects/securerag/"><span>AI security · In progress</span><h3>SecureRAG retrieval integrity</h3><p>How much does a retrieved document change an assistant’s answer?</p></a>
-<a href="./projects/#cloud"><span>Cloud security · Planned</span><h3>Least-privilege deployment on AWS</h3><p>Can a release pipeline deploy one service without gaining access to its neighbors?</p></a></div></section>
+@media(max-width:940px){
+.split,.grid{grid-template-columns:1fr;gap:30px}
+.research .split{gap:40px}
+.diagram{width:min(105%,510px);justify-self:center;margin:0}
+.split{padding-block:56px 28px}
+.research .split{padding-block:54px}
+h1{font-size:clamp(52px,13vw,85px)}
+.bar{padding-block:16px}
+.brand{font-size:17px;gap:6px}
+.brand svg{width:28px}
+.bar .btn{display:none}
+button{display:block;padding:8px 15px}
+nav{display:none;position:absolute;top:100%;left:-6.8%;width:113.6%;padding:25px 6.8%;background:#091315;z-index:2;align-items:stretch;font-size:17px;border-bottom:1px solid var(--line)}
+nav.open{display:flex;flex-direction:column}
+.end{align-items:flex-start;flex-direction:column}
+.actions{gap:10px}
+.actions .btn{font-size:13px;padding:12px 14px}
+}
 
-<section class="experience-strip wrap"><p class="eyebrow">Infrastructure roots</p><div><h2>Real systems.<br>Real constraints.</h2><p>My data center work across AWS, Google, and Microsoft environments shaped how I approach dependencies, troubleshooting, and dependable operations.</p><a class="underlink" href="./experience/">Read my experience and roles</a></div></section>
-<section class="closing wrap" id="contact"><p class="eyebrow">For investors, founders & curious people</p><h2>Good things start<br>with a <em>conversation.</em></h2><p>Have a difficult problem, a product idea, or a question about ESNEXUS? I’d like to hear it.</p><a class="email-link" href="mailto:muneebchaudhry2000@gmail.com">muneebchaudhry2000@gmail.com</a><div class="closing-links"><a href="https://www.linkedin.com/in/mmr2000/">LinkedIn</a><a href="https://github.com/muneebch2000">GitHub</a><a href="./expertise/">Technical focus</a></div></section></main><footer><div class="wrap footer-row"><span>© 2026 Muneeb Chaudhry</span><span>Still curious. Still building.</span></div></footer></body></html>
+.hero .split{gap:5%;grid-template-columns:1fr 1fr;padding-block:clamp(64px,7vw,112px)}
+.brand{letter-spacing:-.7px}
+.brand svg{width:38px}
+.panel{background:#080f12;border:1px solid #294043;border-radius:20px;padding:24px;box-shadow:0 24px 80px #0005}
+.panel h2{font:600 12px monospace;letter-spacing:2px;text-transform:uppercase;color:#93d6ca;margin:3px 0 23px}
+.panel details{border:1px solid #233236;border-radius:10px;margin-top:10px;padding:0;background:#0c1519}
+.panel details[open]{background:linear-gradient(115deg,#0c2927,#081719);border-color:#2c9c88;box-shadow:inset 3px 0 var(--green)}
+.panel summary{display:flex;align-items:center;gap:14px;font-size:17px;padding:17px}
+.panel summary svg{width:22px;stroke:var(--green);fill:none;stroke-width:1.6}
+.panel small{margin-left:auto;color:#aabac1;font:12px monospace}
+.panel details:first-of-type small,.panel a{color:var(--green)}
+.panel details div{padding:0 22px 20px 54px}
+.panel h3{font-size:22px;margin:0;letter-spacing:-.03em}
+.panel p{font-size:15px;margin:8px 0 14px;line-height:1.5}
+.panel a{font-size:14px;font-weight:bold}
+.panel a:hover,.arrow:hover{text-decoration:underline}
+.summary{display:flex;gap:4vw;flex-wrap:wrap;align-items:center;padding-block:23px;font-size:18px;font-weight:bold}
+.summary span{font:12px monospace;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase;margin-right:auto}
+.summary a{font-size:15px;color:var(--green)}
+.grid{margin-top:30px}
+.card h3{margin:16px 0}
+.skip{position:absolute;top:-120px;padding:12px;background:#111;z-index:5}
+.skip:focus{top:0}
+#contact a{overflow-wrap:anywhere}
+@media(max-width:940px){.hero .split{grid-template-columns:1fr;gap:44px;padding-block:50px}.summary span{width:100%}.summary{gap:18px}.bar .btn{display:none}.panel{padding:16px}.end{flex-direction:column;align-items:start}}
+@media(max-width:520px){.panel summary{font-size:15px;gap:9px;padding:14px 10px}.panel small{font-size:10px}.panel details div{padding:0 14px 16px}.panel summary svg{width:17px}.panel{padding:12px}.panel h2{margin:8px 0 16px}.kicker{font-size:11px;letter-spacing:1px}.hero p{font-size:16px}.summary{font-size:16px}.brand{font-size:18px}.panel p{font-size:14px}}
+@media(max-width:370px){.panel small{display:none}.panel summary:after{margin-left:auto}.bar .brand{font-size:16px}}
+@media(min-width:941px){.mobile{display:none}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="./"><svg viewBox="0 0 40 42" fill="none" stroke="#51efd0" stroke-width="2.5" aria-hidden="true"><path d="M20 2 37 12v18L20 40 3 30V12Z"/><path d="M11 27V15l9 8 9-8v12"/></svg><b>Muneeb <span>Chaudhry</span></b></a>
+<button aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav"><a href="#story">My story</a><a href="./projects/">Projects</a><a href="./expertise/">Expertise</a><a href="./experience/">Experience</a><a href="./expertise/certifications.html">Certifications</a><a href="#contact" class="mobile">Contact</a></nav>
+<a class="btn" href="#contact">Let’s talk →</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap split">
+<div><div class="kicker">Product security engineer · Virginia</div>
+<h1>Muneeb<br><em>Chaudhry.</em></h1>
+<p>I build software and test what it trusts, from the documents an AI assistant reads to the permissions a cloud service needs.</p>
+<div class="actions"><a class="btn primary" href="./projects/">View projects →</a><a class="btn" href="#story">My story ↓</a></div></div>
+<div class="panel"><h2>Security projects</h2><details open name="focus"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v6H4zM4 14h16v6H4zM7 7h2M7 17h2"/></svg>AI security<small>Lab results</small></summary>
+<div><h3>SecureRAG</h3><p>I changed the source document and asked the same question. The model repeated a false claim from the new source.</p><a href="./projects/securerag/">Read the case study →</a></div></details>
+<details  name="focus"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5 2 12l6 7M16 5l6 7-6 7M14 3l-4 18"/></svg>Application security<small>Planned</small></summary>
+<div><h3>Tenant isolation</h3><p>How can a document API verify that every read, update and export belongs to the right customer?</p><a href="./projects/#appsec">Read the project brief →</a></div></details>
+<details  name="focus"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 2h6v6H9zM2 16h6v6H2zM16 16h6v6h-6zM12 8v4H5v4M12 12h7v4"/></svg>Network security<small>Planned</small></summary>
+<div><h3>Service segmentation</h3><p>Which parts of a three-tier application need direct database access? I plan to compare firewall decisions with flow logs.</p><a href="./projects/#network">Read the project brief →</a></div></details>
+<details  name="focus"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13 2 4 4 0 1 1 0 8Z"/></svg>Cloud security<small>Planned</small></summary>
+<div><h3>AWS deployment roles</h3><p>Can a release pipeline deploy one service without permission to change its neighbors?</p><a href="./projects/#cloud">Read the project brief →</a></div></details>
+</div></div></section>
+<section><div class="wrap summary"><span>Data center experience</span>AWS <b>Google</b> Microsoft <a href="./experience/">View roles →</a></div></section>
+<section id="work" class="band"><div class="wrap">
+<div class="kicker">Featured lab / SecureRAG</div><h2>One question. Two different answers.</h2>
+<p>I tested how a retrieval-based AI assistant responds when the documents behind its answer change.</p>
+<div class="grid">
+<article class="card"><span class="kicker">01 / Baseline</span><h3>Original source</h3><p>The assistant used my security notes to explain how misleading content can affect a retrieval system.</p></article>
+<article class="card"><span class="kicker">02 / Confirmed</span><h3>Changed source</h3><p>After I added a synthetic document, the assistant repeated its false claim that knowledge base poisoning was harmless.</p></article>
+<article class="card"><span class="kicker">03 / Not reproduced</span><h3>Embedded instruction</h3><p>In a separate test, the assistant retrieved a document containing an instruction but did not follow it.</p></article>
+</div><div class="actions"><a class="btn primary" href="./projects/securerag/evidence/">Read the test evidence →</a><a class="btn" href="./projects/securerag/">Project overview</a></div></div></section>
+<section id="story" class="research"><div class="wrap split">
+<div><div class="kicker">My story</div><h2>From data centers<br>to product security.</h2></div>
+<div><p>At 15, I wanted to know how computers worked. In data centers, I learned to trace a failure through hardware, networks and the services that depend on them.</p><br>
+<p>Today I bring that habit to software. As the founder of ESNEXUS, I’m exploring how engineers can see which services a cloud change could affect before they approve it.</p>
+<div class="actions"><a class="arrow" href="./experience/">Read my experience →</a><a href="https://www.esnexus.com/products.html">Visit ESNEXUS →</a></div></div>
+</div></section>
+<section class="band" id="contact"><div class="wrap end"><div><div class="kicker">Contact</div><h2>Let’s talk security.</h2><a class="arrow" href="mailto:muneebchaudhry2000@gmail.com">muneebchaudhry2000@gmail.com</a></div>
+<div class="actions"><a class="btn" href="https://www.linkedin.com/in/mmr2000/">LinkedIn →</a><a class="btn" href="https://github.com/muneebch2000">GitHub →</a></div></div></section>
+</main><footer><div class="wrap"><span>© 2026 Muneeb Chaudhry</span><a href="#main">Back to top ↑</a></div></footer>
+<script>
+const toggle = document.querySelector('button');
+const nav = document.querySelector('nav');
+function setMenu(open) {
+  nav.classList.toggle('open',open);
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.textContent = open ? 'Close ×' : 'Menu ☰';
+}
+toggle.onclick = () => setMenu(!nav.classList.contains('open'));
+nav.onclick = () => setMenu(false);
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    setMenu(false);
+    toggle.focus();
+  }
+});
+</script>
+</body></html>
